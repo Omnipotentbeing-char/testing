@@ -1,0 +1,13 @@
+{
+  "total_test_accounts": 495807,
+  "confirmed_laundering_accounts": 2024,
+  "precision_at_100_ai": 55.0,
+  "precision_at_100_rule": 6.0,
+  "recall_at_5pct_budget_ai": 31.87,
+  "recall_at_5pct_budget_rule": 7.36,
+  "alerts_for_50pct_recall_ai": 75136,
+  "alerts_for_50pct_recall_rule": 166341,
+  "alert_reduction_factor": 2.21,
+  "dataset_tested": "LI-Small (Low-Illicit Unseen Banking Network)",
+  "retrained": false
+}

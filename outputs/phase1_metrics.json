@@ -1,0 +1,11 @@
+{
+  "total_test_accounts": 363776,
+  "true_laundering_accounts": 2844,
+  "precision_at_100_xgb": 90.0,
+  "precision_at_100_baseline": 4.0,
+  "recall_at_5pct_budget_xgb": 43.95,
+  "recall_at_5pct_budget_baseline": 9.92,
+  "alerts_for_50pct_recall_xgb": 29149,
+  "alerts_for_50pct_recall_baseline": 104342,
+  "alert_reduction_factor": 3.58
+}
